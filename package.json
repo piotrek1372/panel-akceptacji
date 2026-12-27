@@ -1,0 +1,36 @@
+{
+  "name": "panel-akceptacji",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:api": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:demo": "vue-tsc --noEmit && vite build --mode demo --outDir ../dist-demo",
+    "start": "tsx server/index.ts",
+    "test": "vitest run",
+    "openapi": "tsx server/export-openapi.ts"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "@fastify/swagger": "^9.10.0",
+    "@fastify/swagger-ui": "^6.1.5",
+    "@fastify/type-provider-typebox": "^6.3.1",
+    "fastify": "^5.12.10",
+    "tsx": "^4.23.16",
+    "typebox": "^1.4.13",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7",
+    "vue-tsc": "^3.4.5"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
